@@ -1,2 +1,3 @@
 # qc-dashboard
-Web dashboard for reviewing sequencing QC metrics across runs.
+
+Dashboard for sequencing QC metrics.
