@@ -1,0 +1,10 @@
+{
+  "name": "qc-dashboard",
+  "version": "2.1.0",
+  "description": "Dashboard for sequencing QC metrics",
+  "main": "index.js",
+  "dependencies": {
+    "express": "",
+    "ejs": "^3.1.9"
+  }
+}
